@@ -4,7 +4,7 @@
 
 Combines BM25 keyword retrieval, dense vector search (ChromaDB), Reciprocal Rank Fusion, Claude LLM reranking, and RAG response generation into a single end-to-end pipeline.
 
-Built to demonstrate production AI search engineering patterns used at Nike ($8B eCommerce, $150M revenue impact from AI search).
+Built to demonstrate production AI search engineering patterns.
 
 ---
 
@@ -105,4 +105,4 @@ searchrag/
 
 ---
 
-*Built by Reddy Yakkanti — AI Search Leader. Previously shipped hybrid search at Nike ($8B eCommerce).*
+*Built by Reddy Yakkanti — AI Search Leader. Shipped hybrid search at Nike.*
