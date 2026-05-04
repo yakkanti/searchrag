@@ -1,6 +1,6 @@
 # SearchRAG 🔍
 
-> Hybrid product search with LLM reranking and RAG — built in 2 days.
+> Hybrid product search with LLM reranking and RAG
 
 Combines BM25 keyword retrieval, dense vector search (ChromaDB), Reciprocal Rank Fusion, Claude LLM reranking, and RAG response generation into a single end-to-end pipeline.
 
@@ -105,4 +105,4 @@ searchrag/
 
 ---
 
-*Built by Reddy Yakkanti — AI Search Engineer. Previously shipped hybrid search at Nike ($8B eCommerce).*
+*Built by Reddy Yakkanti — AI Search Leader. Previously shipped hybrid search at Nike ($8B eCommerce).*
